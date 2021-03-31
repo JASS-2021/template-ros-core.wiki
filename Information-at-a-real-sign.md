@@ -1,12 +1,15 @@
 Currently editing
 
-Information about the apriltags_out
+## apriltags_out
+![apriltags_out](https://user-images.githubusercontent.com/57354504/113160143-21a02f00-9235-11eb-9fd7-455b8b7ea03c.png)
 
 On each packet the following pieces of information are published:
 
 Header:
 
 	seq: 	Sequence number of the packet
+        
+
 
 The information that is visible from the camera.
 
@@ -35,9 +38,28 @@ Detections:
 Infos:
 
     header: 	Same header as packet
+
 	id:		Same as tag_id
+
 	tag_type:	Type of the April tag
+
 	street_name:	Currently empty, can be used to provide name of street
+
 	traffic_sigtype:	Giving 12 to describe a T intersection
+
 	vehicle_name:	Currently empty, can be used to provide name of duckiebot
+
 	location:	0 because the duckiebot is unaware of its location
+
+
+## apriltags_intersection
+![apriltags_intersection](https://user-images.githubusercontent.com/57354504/113160404-62984380-9235-11eb-8292-42b35bf858f9.png)
+
+On each packet the following pieces of information are published:
+
+Header: 
+
+    Same information as all headers
+Data: 
+
+    Currently only a boolean value representing whether the current image is an intersection
