@@ -1,4 +1,4 @@
-Currently editing
+The information available by the duckie bot at an intersection by the following topics:
 
 ## apriltags_out
 ![apriltags_out](https://user-images.githubusercontent.com/57354504/113160143-21a02f00-9235-11eb-9fd7-455b8b7ea03c.png)
@@ -8,16 +8,18 @@ On each packet the following pieces of information are published:
 Header:
 
 	seq: 	Sequence number of the packet
-        
+    secs:   Timestamp of the packet (Available in seconds and nanoseconds)
+    frame_id: Specifies the point of reference for data contained in that message
 
 
-The information that is visible from the camera.
 
-Detections:
+Information visible from the camera:
+
+Detections:   
 
 	transform:		Details on current movement.
-		translation:	x,y,z coordinates of ()
-		rotation:	x,y,z coordinates of (), along with angular velocity w	
+		translation:	x,y,z translation coordinates of movement of duckie bot
+		rotation:	x,y,z rotation coordinates of duckie bot with angular velocity w	
 
     tag_id:		The decoded id of the tag of the intersection
 
@@ -45,7 +47,7 @@ Infos:
 
 	street_name:	Currently empty, can be used to provide name of street
 
-	traffic_sigtype:	Giving 12 to describe a T intersection
+	traffic_sign_type: Giving 12 to describe a T intersection
 
 	vehicle_name:	Currently empty, can be used to provide name of duckiebot
 
@@ -59,7 +61,10 @@ On each packet the following pieces of information are published:
 
 Header: 
 
-    Same information as all headers
+	seq: 	Sequence number of the packet
+    secs:   Timestamp of the packet (Available in seconds and nanoseconds)
+    frame_id: Specifies the point of reference for data contained in that message
+
 Data: 
 
     Currently only a boolean value representing whether the current image is an intersection
